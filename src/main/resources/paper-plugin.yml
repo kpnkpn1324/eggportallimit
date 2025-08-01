@@ -1,0 +1,4 @@
+name: eggportallimit
+version: '1.0-SNAPSHOT'
+main: project.eggportallimit.Eggportallimit
+api-version: '1.20'
